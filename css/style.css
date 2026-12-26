@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+h1,
+h2, 
+h3 {
+  font-family: "Annie Use Your Telescope", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* mobile first */
+.navbar {
+  background-color: aquamarine;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+}
+
+.navbar ul {
+  display: none;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../images/hero-restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#food-list {
+  background-color: aquamarine;
+  height: 30px;
+  width: 300px;
+  text-align: center;
+  border-radius: 5px;
+  padding: 2px;
+}
+
+.card {
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: full;
+  height: 200px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  background-color: gold;
+  color: black;
+  transition: transform 2s ease 2s;
+}
+
+.food-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+
+.food-gallery img {
+  aspect-ratio: 4/3;
+  width: 100%;
+  object-fit: cover;
+}
+
+.user {
+  padding: 10px;
+}
+
+
+.contact-form {
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem;
+  margin: 0 auto;
+}
+.user input {
+  width: 100%;
+}
+
+textarea {
+  margin-left: 10px;
+  width: 100%;
+}
+
+[type="submit"] {
+  margin: 10px;
+  width: 100%;
+  height: 30px;
+  background-color: aquamarine;
+  color: black;
+  border: none;
+  border-radius: 5px;
+}
+
+footer {
+  text-align: center;
+}
+
+
+@media (min-width: 1024px) {
+  .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 5px;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+  .navbar ul a {
+    text-decoration: none;
+    color: black;
+  }
+
+  .food-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+  }
+
+  .card {
+    margin: 5px;
+  }
+
+  .contact-form {
+    max-width: none;
+    width: 100%;
+  }
+
+  h3 {
+    padding-left: 2rem;
+    font-weight: 300;
+    font-size: large;
+  }
+}
